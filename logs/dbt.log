@@ -1,0 +1,53 @@
+[0m21:22:31.422897 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000171C9572CF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000171C6665310>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000171CBE27C50>]}
+
+
+============================== 21:22:31.449896 | e880a04f-6e45-465c-a62f-47db650aef75 ==============================
+[0m21:22:31.449896 [info ] [MainThread]: Running with dbt=1.12.8
+[0m21:22:31.451729 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\silas\\.dbt', 'invocation_command': 'dbt init projeto_tempo', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'logs'}
+[0m21:22:31.801650 [info ] [MainThread]: Creating dbt configuration folder at C:\Users\silas\.dbt
+[0m21:22:31.829105 [debug] [MainThread]: Starter project path: G:\Meu Drive\Graduação - Matemática\5º Periodo\Ciclo II\Computação e Tecnologias\projeto_tempo\venv\Lib\site-packages\dbt\include\starter_project
+[0m21:22:32.437097 [info ] [MainThread]: Setting up your profile.
+[0m21:23:07.487160 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+cannot import name 'Credentials' from 'dbt.adapters.base' (G:\Meu Drive\Graduação - Matemática\5º Periodo\Ciclo II\Computação e Tecnologias\projeto_tempo\venv\Lib\site-packages\dbt\adapters\base\__init__.py)
+[0m21:23:07.623123 [error] [MainThread]: Traceback (most recent call last):
+  File "G:\Meu Drive\Graduação - Matemática\5º Periodo\Ciclo II\Computação e Tecnologias\projeto_tempo\venv\Lib\site-packages\dbt\cli\requires.py", line 198, in wrapper
+    result, success = func(*args, **kwargs)
+                      ~~~~^^^^^^^^^^^^^^^^^
+  File "G:\Meu Drive\Graduação - Matemática\5º Periodo\Ciclo II\Computação e Tecnologias\projeto_tempo\venv\Lib\site-packages\dbt\cli\requires.py", line 144, in wrapper
+    return func(*args, **kwargs)
+  File "G:\Meu Drive\Graduação - Matemática\5º Periodo\Ciclo II\Computação e Tecnologias\projeto_tempo\venv\Lib\site-packages\dbt\cli\main.py", line 504, in init
+    results = task.run()
+  File "G:\Meu Drive\Graduação - Matemática\5º Periodo\Ciclo II\Computação e Tecnologias\projeto_tempo\venv\Lib\site-packages\dbt\task\init.py", line 363, in run
+    self.setup_profile(profile_name)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "G:\Meu Drive\Graduação - Matemática\5º Periodo\Ciclo II\Computação e Tecnologias\projeto_tempo\venv\Lib\site-packages\dbt\task\init.py", line 265, in setup_profile
+    self.create_profile_from_target(adapter, profile_name=profile_name)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "G:\Meu Drive\Graduação - Matemática\5º Periodo\Ciclo II\Computação e Tecnologias\projeto_tempo\venv\Lib\site-packages\dbt\task\init.py", line 175, in create_profile_from_target
+    load_plugin(adapter)
+    ~~~~~~~~~~~^^^^^^^^^
+  File "G:\Meu Drive\Graduação - Matemática\5º Periodo\Ciclo II\Computação e Tecnologias\projeto_tempo\venv\Lib\site-packages\dbt\adapters\factory.py", line 239, in load_plugin
+    return FACTORY.load_plugin(name)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "G:\Meu Drive\Graduação - Matemática\5º Periodo\Ciclo II\Computação e Tecnologias\projeto_tempo\venv\Lib\site-packages\dbt\adapters\factory.py", line 68, in load_plugin
+    mod: Any = import_module("." + name, "dbt.adapters")
+               ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python\Lib\importlib\__init__.py", line 88, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 1026, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "G:\Meu Drive\Graduação - Matemática\5º Periodo\Ciclo II\Computação e Tecnologias\projeto_tempo\venv\Lib\site-packages\dbt\adapters\sqlite\__init__.py", line 1, in <module>
+    from dbt.adapters.sqlite.connections import SQLiteConnectionManager
+  File "G:\Meu Drive\Graduação - Matemática\5º Periodo\Ciclo II\Computação e Tecnologias\projeto_tempo\venv\Lib\site-packages\dbt\adapters\sqlite\connections.py", line 10, in <module>
+    from dbt.adapters.base import Credentials
+ImportError: cannot import name 'Credentials' from 'dbt.adapters.base' (G:\Meu Drive\Graduação - Matemática\5º Periodo\Ciclo II\Computação e Tecnologias\projeto_tempo\venv\Lib\site-packages\dbt\adapters\base\__init__.py)
+
+[0m21:23:07.628946 [debug] [MainThread]: Command `dbt init` failed at 21:23:07.628725 after 36.53 seconds
+[0m21:23:07.630246 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000171CBF08640>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000171CBF071D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000171CBDD3570>]}
+[0m21:23:07.631543 [debug] [MainThread]: Flushing usage events
+[0m21:24:01.786674 [debug] [MainThread]: An error was encountered while trying to flush usage events

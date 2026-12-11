@@ -1,0 +1,23 @@
+- Instalar DBT-Core + LIB
+pip install dbt-core dbt-sqlite
+ 
+- Instalar Por partes
+pip install dbt-postgres
+pip install dbt-mysql
+pip install dbt-sqlite
+ 
+-- Verificar Versão e se foi instalado
+dbt --version
+ 
+- Iniciar o Projeto
+dbt init NOMEDOPROJETO
+ 
+-- Status do projeto
+dbt debug
+ 
+-- Configurar profile
+C:\Users\NOME_USUARIO\.dbt
+profiles.yml
+ 
+-- Definir Models Sources
+sources.yml
