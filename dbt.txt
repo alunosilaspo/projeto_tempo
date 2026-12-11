@@ -1,7 +1,7 @@
-- Instalar DBT-Core + LIB
+-- Instalar DBT-Core + LIB
 pip install dbt-core dbt-sqlite
  
-- Instalar Por partes
+-- Instalar Por partes
 pip install dbt-postgres
 pip install dbt-mysql
 pip install dbt-sqlite
@@ -9,7 +9,7 @@ pip install dbt-sqlite
 -- Verificar Versão e se foi instalado
 dbt --version
  
-- Iniciar o Projeto
+-- Iniciar o Projeto
 dbt init NOMEDOPROJETO
  
 -- Status do projeto
